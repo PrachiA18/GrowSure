@@ -1,0 +1,18 @@
+# Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# Node / Frontend
+node_modules/
+dist/
+.build/
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
